@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- シンプルな菱形（宝石）アイコン -->
+    <path android:fillColor="#FFE9C46A" android:pathData="M54,30 L74,48 L54,78 L34,48 Z" />
+    <path android:fillColor="#FFF4A261" android:pathData="M34,48 L74,48 L54,78 Z" />
+</vector>

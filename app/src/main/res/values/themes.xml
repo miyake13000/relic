@@ -1,0 +1,12 @@
+<resources>
+    <!-- ゲーム画面：黒背景・全画面 -->
+    <style name="Theme.Relic" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- ゲーム一覧：通常のアプリ画面 -->
+    <style name="Theme.Relic.List" parent="Theme.AppCompat.DayNight.DarkActionBar" />
+</resources>
