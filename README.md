@@ -1,6 +1,6 @@
 # relic
 
-PWA非対応のブラウザゲームを，普通のアプリのようにプレイするための WebView ランチャー
+PWA非対応のブラウザゲームを，普通のアプリのようにプレイするための Android アプリ (WebView ランチャー)
 
 ゲームの URL を登録すると，ゲーム画面をスマホ画面に合わせて拡大し，ゲーム画面以外の要素(ヘッダなど)を削除した画面を作成．
 拡大処理は，ゲームページ内の iframe に canvas のゲーム本体という構造を前提として要素を取得．
@@ -62,10 +62,10 @@ release ビルドは手軽さのため debug 鍵で署名．
 | ファイル | 役割 |
 |---|---|
 | `GameListActivity.kt` | ゲーム一覧・登録・共有の受け取り |
-| `GameActivity.kt` | 全画面の WebView。スクリプトの注入、メニュー |
-| `Game.kt` | ゲームのデータと保存（SharedPreferences に JSON） |
+| `GameActivity.kt` | 全画面の WebView・スクリプトの注入・メニュー |
+| `Game.kt` | ゲームのデータと保存 (SharedPreferences に JSON) |
 | `Shortcuts.kt` | ホーム画面ショートカットとアイコン生成 |
-| `assets/fit.js` | ゲーム画面の検出と拡大。全フレームにドキュメント開始時点で注入 |
+| `assets/fit.js` | ゲーム画面の検出と拡大・全フレームにドキュメント開始時点で注入 |
 | `assets/desktop_ua.js` | `navigator.userAgentData` / `platform` を PC に合わせる |
 
 
